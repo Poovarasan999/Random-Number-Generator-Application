@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Random number">
+  <rect width="32" height="32" rx="8" fill="#1a73e8"/>
+  <g fill="#ffffff">
+    <!-- Dice face (5 pips) — random / chance -->
+    <circle cx="10" cy="10" r="2.25"/>
+    <circle cx="22" cy="10" r="2.25"/>
+    <circle cx="16" cy="16" r="2.25"/>
+    <circle cx="10" cy="22" r="2.25"/>
+    <circle cx="22" cy="22" r="2.25"/>
+  </g>
+</svg>
